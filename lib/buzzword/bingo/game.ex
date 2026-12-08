@@ -42,7 +42,7 @@ defmodule Buzzword.Bingo.Game do
   @type player_score :: {points_sum, marked_count}
   @typedoc "Total points"
   @type points_sum :: pos_integer
-  @typedoc "A map assigning a player score to a player"
+  @typedoc "A map of player scores, keyed by player"
   @type scores :: %{Player.t() => player_score}
   @typedoc "Game size"
   @type size :: pos_integer
